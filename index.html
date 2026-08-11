@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ganiyev's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <link rel="stylesheet" href="script.js" />
+  </head>
+  <body>
+    <header>
+      <!-- Navigation -->
+      <nav class="navigation">
+        <div class="nav-container">
+          <div class="nav-left">
+            <a href="#hero" class="logo">
+              <img src="assets/Ganiyev's Logo.png" alt="Logo" />
+            </a>
+            <div class="nav-links">
+              <a href="#about">About Me</a>
+              <a href="#portfolio">Portfolio</a>
+              <a href="#services">Services</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+          <a href="#" class="cta-btn"
+            >Book A Call
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 15 15"
+            >
+              <path d="M0 0h15v15H0z" fill="none" />
+              <path
+                fill="#5d5d5d"
+                d="M8.293 2.293a1 1 0 0 1 1.414 0l4.5 4.5a1 1 0 0 1 0 1.414l-4.5 4.5a1 1 0 0 1-1.414-1.414L11 8.5H1.5a1 1 0 0 1 0-2H11L8.293 3.707a1 1 0 0 1 0-1.414"
+              />
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span>G</span>
+            <span>A</span>
+            <span>N</span>
+            <span>I</span>
+            <span>Y</span>
+            <span>E</span>
+            <span>V</span>
+          </h1>
+          <p class="hero-subtitle">— FRONT-END WEB DEVELOPER</p>
+          <div class="hero-sides">
+            <div class="hero-left">
+              <img src="assets/Ganiyev's Signature.png" alt="Signature" />
+            </div>
+            <div class="hero-right">
+              <a href="https://t.me/dvlprxx" target="_blank" class="hero-card">
+                <div class="hero-card-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                  >
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <g fill="none" fill-rule="evenodd">
+                      <path
+                        d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"
+                      />
+                      <path
+                        fill="#5d5d5d"
+                        d="M19.777 4.43a1.5 1.5 0 0 1 2.062 1.626l-2.268 13.757c-.22 1.327-1.676 2.088-2.893 1.427c-1.018-.553-2.53-1.405-3.89-2.294c-.68-.445-2.763-1.87-2.507-2.884c.22-.867 3.72-4.125 5.72-6.062c.785-.761.427-1.2-.5-.5c-2.302 1.738-5.998 4.381-7.22 5.125c-1.078.656-1.64.768-2.312.656c-1.226-.204-2.363-.52-3.291-.905c-1.254-.52-1.193-2.244-.001-2.746z"
+                      />
+                    </g>
+                  </svg>
+                </div>
+                <div class="hero-card-info">dvlprxx</div>
+                <div class="hero-card-arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 15 15"
+                  >
+                    <path d="M0 0h15v15H0z" fill="none" />
+                    <path
+                      fill="#5d5d5d"
+                      d="M8.293 2.293a1 1 0 0 1 1.414 0l4.5 4.5a1 1 0 0 1 0 1.414l-4.5 4.5a1 1 0 0 1-1.414-1.414L11 8.5H1.5a1 1 0 0 1 0-2H11L8.293 3.707a1 1 0 0 1 0-1.414"
+                    />
+                  </svg>
+                </div>
+              </a>
+              <a href="https://github.com/dvlprxx" target="_blank" class="hero-card">
+                <div class="hero-card-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path
+                      fill="#5d5d5d"
+                      d="M19.955 6.033a3 3 0 0 1 .019-.356c.024-.23.062-.472.103-.736q.037-.23.074-.487c.056-.397.119-.907.048-1.298c-.033-.185-.132-.554-.49-.77c-.39-.234-.789-.118-1.015-.013c-.546.254-1.191.536-1.791.725c-.3.094-.571.16-.8.188c-.238.03-.382.016-.454-.005c-.98-.29-2.041-.447-3.149-.447c-.962 0-1.89.119-2.758.34c-.394.1-.811.05-1.31-.115a11 11 0 0 1-1.054-.436q-.271-.125-.582-.26c-.285-.121-.65-.168-1.001.022c-.314.17-.472.457-.553.662c-.161.402-.2.929-.214 1.355c-.008.255-.008.56-.009.83c0 .172 0 .33-.002.452q-.005.273-.023.409v.005c-.78 1-1.244 2.188-1.244 3.474c0 1.917 1.03 3.803 2.644 5.011c.789.59 1.71 1.015 2.709 1.294a2.8 2.8 0 0 0-.352 1.327v.858H7.413c-.347 0-.801-.275-1.296-.817c-.462-.506-.814-1.082-.976-1.348c-.347-.572-.894-.894-1.55-.974a.75.75 0 1 0-.182 1.49c.243.029.363.12.45.263l.002.004c.166.272.581.956 1.148 1.576c.535.587 1.375 1.306 2.404 1.306H8.75L8.751 21c0 .414.336.75.75.75h6.497a.75.75 0 0 0 .748-.75v-3.765c0-.492-.142-.983-.388-1.468c.886-.275 1.708-.663 2.404-1.184c1.65-1.235 2.488-3.139 2.488-5.011c0-1.315-.485-2.527-1.295-3.54"
+                    />
+                  </svg>
+                </div>
+                <div class="hero-card-info">dvlprxx</div>
+                <div class="hero-card-arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 15 15"
+                  >
+                    <path d="M0 0h15v15H0z" fill="none" />
+                    <path
+                      fill="#5d5d5d"
+                      d="M8.293 2.293a1 1 0 0 1 1.414 0l4.5 4.5a1 1 0 0 1 0 1.414l-4.5 4.5a1 1 0 0 1-1.414-1.414L11 8.5H1.5a1 1 0 0 1 0-2H11L8.293 3.707a1 1 0 0 1 0-1.414"
+                    />
+                  </svg>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/dvlprxx/" target="_blank" class="hero-card">
+                <div class="hero-card-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path
+                      fill="#5d5d5d"
+                      d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"
+                    />
+                  </svg>
+                </div>
+                <div class="hero-card-info">dvlprxx</div>
+                <div class="hero-card-arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 15 15"
+                  >
+                    <path d="M0 0h15v15H0z" fill="none" />
+                    <path
+                      fill="#5d5d5d"
+                      d="M8.293 2.293a1 1 0 0 1 1.414 0l4.5 4.5a1 1 0 0 1 0 1.414l-4.5 4.5a1 1 0 0 1-1.414-1.414L11 8.5H1.5a1 1 0 0 1 0-2H11L8.293 3.707a1 1 0 0 1 0-1.414"
+                    />
+                  </svg>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <img
+          src="assets/Hero Portret.png"
+          alt="Portrait"
+          class="hero-portrait"
+        />
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-title">
+          <h2>
+            ABOUT <br />
+            ME
+          </h2>
+          <p>Everything you need to know before working with me.</p>
+        </div>
+        <div class="about-image-card">
+          <div class="about-image">
+            <img src="assets/About Portret.png" alt="About Me" />
+          </div>
+          <div class="about-image-content">
+            <span>FRONT-END</span>
+            <span>WEB DEVELOPER</span>
+            <p>
+              Crafting modern, responsive and minimal websites with attention to
+              every detail.
+            </p>
+          </div>
+        </div>
+        <div class="about-info-card">
+          <div class="info-block">
+            <h4>ABOUT</h4>
+            <p>
+              I'm a Front-End Web Developer passionate about building modern
+              websites with clean code, responsive layouts and premium user
+              experiences.
+            </p>
+          </div>
+          <div class="info-block">
+            <h4>SPECIALIZATION</h4>
+            <ul>
+              <li>Landing Pages</li>
+              <li>Portfolio Websites</li>
+              <li>Business Websites</li>
+            </ul>
+          </div>
+          <div class="info-block">
+            <h4>TECH STACK</h4>
+            <div class="skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Tailwind</span>
+              <span>Bootstrap</span>
+              <span>Git</span>
+              <span>Figma</span>
+            </div>
+          </div>
+          <div class="info-block">
+            <h4>EXPERIENCE</h4>
+            <p>2+ Years Learning & Building Projects</p>
+          </div>
+          <div class="info-block">
+            <h4>STATUS</h4>
+            <p>Available for Freelance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-heading">
+          <h2>PORTFOLIO<br />WORKS</h2>
+          <p>Some projects that represent my skills and attention to detail.</p>
+        </div>
+        <!-- Slider Controls -->
+        <div class="work-controls">
+          <button class="work-btn work-prev" aria-label="Previous project">
+            ←
+          </button>
+
+          <button class="work-btn work-next" aria-label="Next project">
+            →
+          </button>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-image">
+              <img
+                src="assets/EnglishBay MockUp.png"
+                alt="EnglishBay Logo MockUp"
+              />
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>EnglishBay Learning Center</h3>
+                <p>Landing Page</p>
+              </div>
+              <a
+                href="https://dvlprxx.github.io/EnglishBay/"
+                target="_blank"
+                class="work-arrow"
+                aria-label="View project"
+              >
+                View Project
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 17L17 7M9 7H17V15"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="assets/Unity MockUp.png" alt="Unity Logo MockUp" />
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Unity Language Academy</h3>
+                <p>Landing Page</p>
+              </div>
+              <a
+                href="https://dvlprxx.github.io/Unity-Learning-Center/"
+                target="_blank"
+                class="work-arrow"
+                aria-label="View project"
+              >
+                View Project
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 17L17 7M9 7H17V15"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img
+                src="assets/TechNex AI MockUp.png"
+                alt="TechNex AI Logo MockUp"
+              />
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>TechNex AI</h3>
+                <p>SASS Page</p>
+              </div>
+              <a
+                href="https://dvlprxx.github.io/technex-ai/"
+                target="_blank"
+                class="work-arrow"
+                aria-label="View project"
+              >
+                View Project
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 17L17 7M9 7H17V15"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-image">
+              <img src="assets/Telegram MockUp.png" alt="Telegram MockUp" />
+            </div>
+            <div class="work-info">
+              <div>
+                <h3>Other Projects</h3>
+                <p>Telegram Channel</p>
+              </div>
+              <a
+                href="https://t.me/ganiyevsportfolio/"
+                target="_blank"
+                class="work-arrow"
+                aria-label="View project"
+              >
+                View Project
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M7 17L17 7M9 7H17V15"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>SERVICES</h2>
+          <p>
+            Premium web development services focused on performance, modern
+            design and user experience.
+          </p>
+        </div>
+        <div class="parent">
+          <div class="div1">
+            <div class="services-card">
+              <div class="services-image">
+                <img
+                  src="assets/DesignToCodeImage.jpg"
+                  alt="Design To Code Image"
+                />
+              </div>
+              <div class="services-content">
+                <div class="services-title">Design To Code</div>
+                <div class="services-subtitle">
+                  Have a design ready? I'll transform it into a modern,
+                  responsive website with clean code and consistent quality.
+                </div>
+                <div class="services-price">$39.99</div>
+                <div class="services-button">Book A Call</div>
+              </div>
+            </div>
+          </div>
+          <div class="div2">
+            <div class="services-card">
+              <div class="services-image">
+                <img
+                  src="assets/ServicesCodingImage.jpg"
+                  alt="Landing Page Coding Image"
+                />
+              </div>
+              <div class="services-content">
+                <div class="services-title">Landing Page</div>
+                <div class="services-subtitle">
+                  Have a design ready? I'll transform it into a modern,
+                  responsive website with clean code and consistent quality.
+                </div>
+                <div class="services-price">$19.99</div>
+                <div class="services-button">Book A Call</div>
+              </div>
+            </div>
+          </div>
+          <div class="div3">
+            <div class="services-card">
+              <div class="services-image">
+                <img
+                  src="assets/StudioImage.jpg"
+                  alt="Studio Background Image"
+                />
+              </div>
+              <div class="services-content">
+                <div class="services-title">Portfolio Website</div>
+                <div class="services-subtitle">
+                  Have a design ready? I'll transform it into a modern,
+                  responsive website with clean code and consistent quality.
+                </div>
+                <div class="services-price">$29.99</div>
+                <div class="services-button">Book A Call</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <h2>CONTACT ME</h2>
+          <p>
+            Ma'lumotlaringizni qoldiring va biz siz bilan 10 daqiqa ichida
+            bog'lanamiz.
+          </p>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-image">
+            <img
+              src="assets/Contact Background.jpg"
+              alt="Monochrome Background"
+            />
+          </div>
+
+          <div class="contact-form-wrapper">
+            <form class="contact-form">
+              <div class="form-group">
+                <label>Your Name</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  placeholder="Enter your name"
+                  required
+                />
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label>Telegram Username</label>
+                <div class="phone-input-wrapper">
+                  <span class="country-code">@</span>
+                  <input
+                    type="tel"
+                    id="phoneInput"
+                    placeholder="username"
+                    maxlength="14"
+                    required
+                  />
+                </div>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label>Select a Service</label>
+                <div class="custom-select" id="courseSelect">
+                  <div class="select-trigger">
+                    <span class="selected-option"> Choose a Service </span>
+
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      fill="none"
+                    >
+                      <path
+                        d="M5 8L10 13L15 8"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+
+                  <div class="select-options">
+                    <div class="select-option">Design to Code</div>
+                    <div class="select-option">Landing Page</div>
+                    <div class="select-option">Portfolio Website</div>
+                  </div>
+                </div>
+
+                <input type="hidden" id="selectedCourse" required />
+                <small class="error-message"></small>
+              </div>
+
+              <button type="submit" class="contact-submit-btn">
+                Send Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-heading">Have a project in mind? Let’s build it.</div>
+        <div class="cta-subheading">
+          I’m open to new projects, collaborations, and ideas. Let’s turn your
+          vision into a fast, modern, and purposeful website.
+        </div>
+        <div class="cta-buttons">
+          <a href="#" class="cta-btn-1">Let’s Build</a>
+          <a href="#" class="cta-btn-2">Free Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-menu">
+          <div class="footer-links">
+            <a href="#about">About Me</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="footer-domain">@dvlprxx.com</div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<script src="./script.js"></script>
